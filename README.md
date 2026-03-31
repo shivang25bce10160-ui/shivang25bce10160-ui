@@ -1,3 +1,19 @@
+# Hi there 👋
+
+## Student Details
+
+Name: Shivang Sharma
+
+Registration Number: 25BCE10160
+
+Branch : B.Tech CSE (Core)
+
+Year: 2025-2029
+
+University: VIT Bhopal University
+
+## What I hope to learn 📚
+I hope to strengthen my problem-solving skills, learn how to build real-world projects, improve my coding skills and prepare for a career in software development.
 ## Hi there 👋
 
 <!--
