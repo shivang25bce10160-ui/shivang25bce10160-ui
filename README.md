@@ -14,7 +14,6 @@ University: VIT Bhopal University
 
 ## What I hope to learn 📚
 I hope to strengthen my problem-solving skills, learn how to build real-world projects, improve my coding skills and prepare for a career in software development.
-## Hi there 👋
 
 <!--
 **shivang25bce10160-ui/shivang25bce10160-ui** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
